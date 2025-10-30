@@ -1,0 +1,18 @@
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Build outputs (not used now, but safe)
+dist/
+build/
+
+# Node (if added later)
+node_modules/
